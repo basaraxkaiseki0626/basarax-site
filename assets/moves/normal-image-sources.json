@@ -1,0 +1,140 @@
+[
+  {
+    "move": "5A",
+    "asset": "assets/moves/masamune-0-normal-1.svg",
+    "sprite": "Azure-0194.png",
+    "reference": "https://www.dustloop.com/wiki/images/4/47/SBX_Date_Masamune_5A.png"
+  },
+  {
+    "move": "5B",
+    "asset": "assets/moves/masamune-1-normal-1.svg",
+    "sprite": "Azure-0203.png",
+    "reference": "https://www.dustloop.com/wiki/images/f/fa/SBX_Date_Masamune_5B.png"
+  },
+  {
+    "move": "5C",
+    "asset": "assets/moves/masamune-2-normal-1.svg",
+    "sprite": "Azure-0214.png",
+    "reference": "https://www.dustloop.com/wiki/images/6/6b/SBX_Date_Masamune_5C.png"
+  },
+  {
+    "move": "2A",
+    "asset": "assets/moves/masamune-3-normal-1.svg",
+    "sprite": "Azure-0346.png",
+    "reference": "https://www.dustloop.com/wiki/images/9/9b/SBX_Date_Masamune_2A.png"
+  },
+  {
+    "move": "2B",
+    "asset": "assets/moves/masamune-4-normal-1.svg",
+    "sprite": "Azure-0353.png",
+    "reference": "https://www.dustloop.com/wiki/images/f/fa/SBX_Date_Masamune_2B.png"
+  },
+  {
+    "move": "2C",
+    "asset": "assets/moves/masamune-5-normal-1.svg",
+    "sprite": "Azure-0367.png",
+    "reference": "https://www.dustloop.com/wiki/images/1/18/SBX_Date_Masamune_2C.png"
+  },
+  {
+    "move": "6B",
+    "asset": "assets/moves/masamune-6-normal-1.svg",
+    "sprite": "Azure-0311.png",
+    "reference": "https://www.dustloop.com/wiki/images/f/f4/SBX_Date_Masamune_6B.png"
+  },
+  {
+    "move": "6C",
+    "asset": "assets/moves/masamune-7-normal-1.svg",
+    "sprite": "Azure-0322.png",
+    "reference": "https://www.dustloop.com/wiki/images/6/64/SBX_Date_Masamune_6C.png"
+  },
+  {
+    "move": "j.A",
+    "asset": "assets/moves/masamune-8-normal-1.svg",
+    "sprite": "Azure-0391.png",
+    "reference": "https://www.dustloop.com/wiki/images/d/dc/SBX_Date_Masamune_jA.png"
+  },
+  {
+    "move": "j.B",
+    "asset": "assets/moves/masamune-9-normal-1.svg",
+    "sprite": "Azure-0403.png",
+    "reference": "https://www.dustloop.com/wiki/images/0/0b/SBX_Date_Masamune_jB.png"
+  },
+  {
+    "move": "j.C",
+    "asset": "assets/moves/masamune-10-normal-1.svg",
+    "sprite": "Azure-0397.png",
+    "reference": "https://www.dustloop.com/wiki/images/9/9f/SBX_Date_Masamune_jC.png"
+  },
+  {
+    "move": "Ground Throw",
+    "asset": "assets/moves/masamune-11-normal-1.png",
+    "sprite": null,
+    "reference": "https://www.dustloop.com/wiki/images/b/b6/SBX_Date_Masamune_Throw.png"
+  },
+  {
+    "move": "5BC",
+    "asset": "assets/moves/masamune-13-normal-1.svg",
+    "sprite": "Azure-0425.png",
+    "reference": "https://www.dustloop.com/wiki/images/a/a2/SBX_Date_Masamune_B%2BC.png"
+  },
+  {
+    "move": "2BC",
+    "asset": "assets/moves/masamune-15-normal-1.svg",
+    "sprite": "Azure-0383.png",
+    "reference": "https://www.dustloop.com/wiki/images/a/af/SBX_Date_Masamune_2B%2BC.png"
+  },
+  {
+    "move": "j.2C",
+    "asset": "assets/moves/masamune-16-normal-1.svg",
+    "sprite": "Azure-0413.png",
+    "reference": "https://www.dustloop.com/wiki/images/e/ec/SBX_Date_Masamune_j2C.png"
+  },
+  {
+    "move": "6BC",
+    "asset": "assets/moves/masamune-17-normal-1.svg",
+    "sprite": "Azure-0425.png",
+    "reference": "https://www.dustloop.com/wiki/images/a/a2/SBX_Date_Masamune_B%2BC.png"
+  },
+  {
+    "move": "2E",
+    "asset": "assets/moves/masamune-21-normal-1.png",
+    "sprite": null,
+    "reference": "https://www.dustloop.com/wiki/images/7/71/SBX_Date_Masamune_2E.png"
+  },
+  {
+    "move": "214A",
+    "asset": "assets/moves/masamune-25-normal-1.png",
+    "sprite": null,
+    "reference": "https://www.dustloop.com/wiki/images/a/aa/SBX_Date_Masamune_214A_1.png"
+  },
+  {
+    "move": "214A",
+    "asset": "assets/moves/masamune-25-normal-2.svg",
+    "sprite": "Azure-0601.png",
+    "reference": "https://www.dustloop.com/wiki/images/e/ec/SBX_Date_Masamune_214A_2.png"
+  },
+  {
+    "move": "214B",
+    "asset": "assets/moves/masamune-32-normal-1.svg",
+    "sprite": "Azure-0569.png",
+    "reference": "https://www.dustloop.com/wiki/images/9/9f/SBX_Date_Masamune_214B_1.png"
+  },
+  {
+    "move": "214B",
+    "asset": "assets/moves/masamune-32-normal-2.svg",
+    "sprite": "Azure-0576.png",
+    "reference": "https://www.dustloop.com/wiki/images/9/9d/SBX_Date_Masamune_214B_2.png"
+  },
+  {
+    "move": "214C",
+    "asset": "assets/moves/masamune-33-normal-1.png",
+    "sprite": null,
+    "reference": "https://www.dustloop.com/wiki/images/e/ed/SBX_Date_Masamune_214C-1.png"
+  },
+  {
+    "move": "214214C",
+    "asset": "assets/moves/masamune-34-normal-1.png",
+    "sprite": null,
+    "reference": "https://www.dustloop.com/wiki/images/1/1d/SBX_Date_Masamune_214214C2.png"
+  }
+]

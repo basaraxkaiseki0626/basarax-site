@@ -1,0 +1,123 @@
+{
+  "move": "5A",
+  "character": "masamune",
+  "stateSHA256": "fd5ac506c2d18968177ecb492b48df83d9d6bf3d10f207885754c694b3910579",
+  "capturedActionAge": 6,
+  "activeRange": [
+    6,
+    6
+  ],
+  "savedRuntimeAttackBoxCount": 1,
+  "liveAnimationFrame": "0x19702d4",
+  "frameDuration": 3,
+  "textureId": 289,
+  "sourceSprite": "Azure-0194.png",
+  "spriteAlphaMatchesNativeTexture": true,
+  "facing": "right",
+  "origin": [
+    863.0,
+    747.0
+  ],
+  "boxes": [
+    {
+      "type": 0,
+      "kind": "attack",
+      "sourcePointer": "0x19702f4",
+      "world": [
+        1001.4012451171875,
+        800.0,
+        1079.4012451171875,
+        835.0
+      ],
+      "sprite": [
+        138.4012451171875,
+        53.0,
+        216.4012451171875,
+        88.0
+      ]
+    },
+    {
+      "type": 1,
+      "kind": "hurt",
+      "sourcePointer": "0x1970300",
+      "world": [
+        934.4012451171875,
+        772.0,
+        992.4012451171875,
+        911.0
+      ],
+      "sprite": [
+        71.4012451171875,
+        25.0,
+        129.4012451171875,
+        164.0
+      ]
+    },
+    {
+      "type": 1,
+      "kind": "hurt",
+      "sourcePointer": "0x197030c",
+      "world": [
+        904.4012451171875,
+        895.0,
+        1020.4012451171875,
+        960.0
+      ],
+      "sprite": [
+        41.4012451171875,
+        148.0,
+        157.4012451171875,
+        213.0
+      ]
+    },
+    {
+      "type": 1,
+      "kind": "hurt",
+      "sourcePointer": "0x1970318",
+      "world": [
+        874.4012451171875,
+        941.0,
+        1045.4012451171875,
+        998.0
+      ],
+      "sprite": [
+        11.4012451171875,
+        194.0,
+        182.4012451171875,
+        251.0
+      ]
+    },
+    {
+      "type": 1,
+      "kind": "hurt",
+      "sourcePointer": "0x1970324",
+      "world": [
+        898.4012451171875,
+        793.0,
+        1052.4012451171875,
+        845.0
+      ],
+      "sprite": [
+        35.4012451171875,
+        46.0,
+        189.4012451171875,
+        98.0
+      ]
+    }
+  ],
+  "scope": "Live first-active frame at action age6, active count1. Current sprite alpha validated against native texture; boxes copied directly from the runtime collision buffer. Horizontal image flip transforms the image anchor as well as the pixels.",
+  "recordedHUD": {
+    "startup": 6,
+    "active": 3,
+    "recovery": 10,
+    "onBlock": -4,
+    "onBlockDisplayRaw": -3,
+    "onBlockCorrection": "user-confirmed magnitude +1F",
+    "damage": 25,
+    "guard": "Mid",
+    "attackLevelRaw": 0,
+    "attackLevel": 1,
+    "recoveryRaw": 9
+  },
+  "note": "User verified correction: recovery display9F -> actual10F; guard display-3F -> actual-4F; level display0 ->1."
+}

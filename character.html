@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BASARAX 判定資料</title><link rel="stylesheet" href="style.css">
+<header class="site-header"><a class="site-brand" href="home.html">BASARAX <span>判定資料</span></a><nav class="site-nav" aria-label="メインメニュー"><a href="home.html">ホーム</a><a href="characters.html" aria-current="page">キャラ別</a><a href="unused.html">没技候補</a><a href="bugs.html">バグ</a><a href="replays.html">リプレイ</a><a href="downloads.html">配布</a></nav><span class="private">試験公開</span></header>
+<div class="layout"><aside><p>キャラクター</p><nav id="characters" aria-label="キャラクター"></nav><nav id="categories" aria-label="技の種類"></nav></aside>
+<main><div class="crumb" id="breadcrumb"></div>
+<div class="character-heading"><div><h1 id="character-name"></h1><p class="intro">攻撃判定の画像と、技の動作を調べる資料。</p></div><img class="portrait" id="portrait" alt=""></div>
+<div class="notice"><strong>技の数値と、動き・判定を確認できます。</strong>出典の参考値と実測を分けて掲載しています。動作表示は内部データを使った試作です。移動・回転・飛び道具などの同期が未対応の項目があります。「判定未確認」は判定なし・無敵を意味しません。</div>
+<p class="source-note" id="reference-source"></p>
+<div class="tools"><input id="search" type="search" placeholder="技名・コマンドを検索" aria-label="技名・コマンドを検索"><span id="count"></span></div>
+<div id="motion-settings"></div><div id="moves"></div><p id="empty" hidden></p></main></div>
+<dialog id="viewer"><button id="close" aria-label="閉じる">×</button><h2 id="title"></h2><video id="video" controls playsinline preload="metadata"></video>
+<div class="playback"><label>再生速度 <select id="speed"><option value="0.25">0.25倍</option><option value="0.5">0.5倍</option><option value="1" selected>1倍</option></select></label><button id="back">少し戻る</button><button id="forward">少し進む</button></div>
+<p>移動単位は録画時間の1/60秒です。ゲーム内の1Fとの対応は未確認です。</p><p id="source"></p></dialog>
+<footer>技の参考数値は各キャラの出典リンクから原文と履歴を確認できます。動作・判定の表示は検証中です。<br>ゲーム画像の権利は各権利者に帰属します。</footer>
+<script src="catalog-data.js"></script><script src="motion-player.js"></script><script src="app.js"></script></html>

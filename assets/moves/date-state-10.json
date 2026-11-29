@@ -1,0 +1,112 @@
+{
+  "source": "必殺技\\JET X.p2s",
+  "folder": "work\\date_all\\state-10",
+  "texture": 410,
+  "sprite": "Azure-0472.png",
+  "spriteValidation": "complete-alpha",
+  "frame": "0x1973ee0",
+  "origin": [
+    826.0,
+    723.0
+  ],
+  "boxes": [
+    {
+      "type": 1,
+      "sourcePointer": "0x1973f00",
+      "world": [
+        944.5411987304688,
+        822.0,
+        1069.5411376953125,
+        878.0
+      ],
+      "sprite": [
+        118.54119873046875,
+        99.0,
+        243.5411376953125,
+        155.0
+      ],
+      "owner": "main"
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1973f0c",
+      "world": [
+        956.5411987304688,
+        874.0,
+        1058.5411376953125,
+        931.0
+      ],
+      "sprite": [
+        130.54119873046875,
+        151.0,
+        232.5411376953125,
+        208.0
+      ],
+      "owner": "main"
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1973f18",
+      "world": [
+        1008.5411987304688,
+        922.0,
+        1077.5411376953125,
+        998.0
+      ],
+      "sprite": [
+        182.54119873046875,
+        199.0,
+        251.5411376953125,
+        275.0
+      ],
+      "owner": "main"
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1973f24",
+      "world": [
+        863.5411987304688,
+        925.0,
+        988.5411987304688,
+        1006.0
+      ],
+      "sprite": [
+        37.54119873046875,
+        202.0,
+        162.54119873046875,
+        283.0
+      ],
+      "owner": "main"
+    },
+    {
+      "type": 0,
+      "sourcePointer": "0x19b87f0",
+      "world": [
+        1072.5411376953125,
+        788.0,
+        1146.5411376953125,
+        882.0
+      ],
+      "owner": "0xa89410"
+    }
+  ],
+  "scope": "Main character and attacking owned effect objects on side 1; saved frame only.",
+  "status": "verified",
+  "facing": "right",
+  "effects": [
+    {
+      "actor": "0xa89410",
+      "resource": "0x4e20",
+      "texture": 0,
+      "scale": [
+        2.0,
+        1.0
+      ],
+      "origin": [
+        976.0,
+        771.0
+      ],
+      "status": "verified"
+    }
+  ]
+}

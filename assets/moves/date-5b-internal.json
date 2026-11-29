@@ -1,0 +1,95 @@
+{
+  "stateSlot": 8,
+  "memorySHA256": "8fa8f9a24255ebaa53ce321a26380937221a4c00eb7c86f62822745a1b1b4142",
+  "actor": "0xa81f44",
+  "model": "0xa1b8c0",
+  "collisionBuffer": "0xab72b4",
+  "animationFrame": "0x11c7db0",
+  "textureId": 298,
+  "nativeTextureCrop": [
+    167,
+    249,
+    525,
+    453
+  ],
+  "drawOriginWorld": [
+    683.0,
+    797.0
+  ],
+  "sourceSprite": "Azure-0203.png",
+  "spriteAlphaMatchesNativeTexture": true,
+  "capturedFacing": "left",
+  "facing": "right",
+  "displayTransform": "mirror image and collision rectangles together",
+  "boxes": [
+    {
+      "kind": "attack",
+      "type": 0,
+      "sourcePointer": "0x11c7dd0",
+      "world": [
+        687.998779296875,
+        835.0,
+        920.998779296875,
+        872.0
+      ],
+      "sprite": [
+        120.001220703125,
+        38.0,
+        353.001220703125,
+        75.0
+      ]
+    },
+    {
+      "kind": "hurt",
+      "type": 1,
+      "sourcePointer": "0x11c7ddc",
+      "world": [
+        826.998779296875,
+        907.0,
+        1032.998779296875,
+        1004.0
+      ],
+      "sprite": [
+        8.001220703125,
+        110.0,
+        214.001220703125,
+        207.0
+      ]
+    },
+    {
+      "kind": "hurt",
+      "type": 1,
+      "sourcePointer": "0x11c7de8",
+      "world": [
+        723.998779296875,
+        808.0,
+        931.998779296875,
+        873.0
+      ],
+      "sprite": [
+        109.001220703125,
+        11.0,
+        317.001220703125,
+        76.0
+      ]
+    },
+    {
+      "kind": "hurt",
+      "type": 1,
+      "sourcePointer": "0x11c7df4",
+      "world": [
+        846.998779296875,
+        844.0,
+        992.998779296875,
+        919.0
+      ],
+      "sprite": [
+        48.001220703125,
+        47.0,
+        194.001220703125,
+        122.0
+      ]
+    }
+  ],
+  "scope": "Only the captured active frame; this is not the union of all active frames. Pushboxes and other objects excluded."
+}

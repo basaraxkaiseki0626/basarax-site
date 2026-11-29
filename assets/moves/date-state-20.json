@@ -1,0 +1,137 @@
+{
+  "source": "超必殺技\\HELL DRAGON 100.p2s",
+  "folder": "work\\date_all\\state-20",
+  "texture": 565,
+  "sprite": "Azure-0803.png",
+  "spriteValidation": "complete-alpha",
+  "frame": "0x1976fd8",
+  "origin": [
+    645.0,
+    791.0
+  ],
+  "boxes": [
+    {
+      "type": 1,
+      "sourcePointer": "0x1976ff8",
+      "world": [
+        715.8565673828125,
+        820.0,
+        862.8565673828125,
+        868.0
+      ],
+      "sprite": [
+        70.8565673828125,
+        29.0,
+        217.8565673828125,
+        77.0
+      ],
+      "owner": "main"
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1977004",
+      "world": [
+        736.8565673828125,
+        807.0,
+        791.8565673828125,
+        974.0
+      ],
+      "sprite": [
+        91.8565673828125,
+        16.0,
+        146.8565673828125,
+        183.0
+      ],
+      "owner": "main"
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1977010",
+      "world": [
+        791.8565673828125,
+        899.0,
+        848.8565673828125,
+        962.0
+      ],
+      "sprite": [
+        146.8565673828125,
+        108.0,
+        203.8565673828125,
+        171.0
+      ],
+      "owner": "main"
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x197701c",
+      "world": [
+        685.8565673828125,
+        951.0,
+        890.8565673828125,
+        1002.0
+      ],
+      "sprite": [
+        40.8565673828125,
+        160.0,
+        245.8565673828125,
+        211.0
+      ],
+      "owner": "main"
+    },
+    {
+      "type": 0,
+      "sourcePointer": "0x1a0bd90",
+      "world": [
+        727.8565673828125,
+        789.5999755859375,
+        903.8565673828125,
+        930.3999633789062
+      ],
+      "owner": "0xa89820"
+    },
+    {
+      "type": 0,
+      "sourcePointer": "0x1a40e34",
+      "world": [
+        1097.8565673828125,
+        716.0,
+        1265.8565673828125,
+        884.0
+      ],
+      "owner": "0xa90ff8"
+    }
+  ],
+  "scope": "Main character and attacking owned effect objects on side 1; saved frame only.",
+  "status": "verified",
+  "facing": "right",
+  "effects": [
+    {
+      "actor": "0xa89820",
+      "resource": "0x4e26",
+      "texture": 0,
+      "scale": [
+        1.0,
+        2.200000047683716
+      ],
+      "origin": [
+        711.0,
+        615.7999947071075
+      ],
+      "status": "verified"
+    },
+    {
+      "actor": "0xa90ff8",
+      "resource": "0x4e52",
+      "texture": 3,
+      "scale": [
+        3.0,
+        1.0
+      ],
+      "origin": [
+        998.0,
+        741.0
+      ],
+      "status": "verified"
+    }
+  ]
+}

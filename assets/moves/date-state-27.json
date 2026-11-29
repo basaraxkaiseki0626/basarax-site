@@ -1,0 +1,49 @@
+{
+  "source": "超必殺技\\PHANTOM DIVE 二段目.p2s",
+  "folder": "work\\date_all\\state-27",
+  "texture": 527,
+  "sprite": "Azure-0838.png",
+  "spriteValidation": "complete-alpha",
+  "frame": "0x1976418",
+  "origin": [
+    221.0,
+    794.0
+  ],
+  "boxes": [
+    {
+      "type": 0,
+      "sourcePointer": "0x1976438",
+      "world": [
+        344.4897766113281,
+        837.0,
+        487.4897766113281,
+        969.0
+      ],
+      "sprite": [
+        123.48977661132812,
+        43.0,
+        266.4897766113281,
+        175.0
+      ]
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1976444",
+      "world": [
+        248.48977661132812,
+        806.0,
+        390.4897766113281,
+        997.0
+      ],
+      "sprite": [
+        27.489776611328125,
+        12.0,
+        169.48977661132812,
+        203.0
+      ]
+    }
+  ],
+  "scope": "Saved frame of main character only; independent projectile/effect objects excluded.",
+  "status": "verified",
+  "facing": "right"
+}

@@ -1,0 +1,81 @@
+{
+  "source": "必殺技\\RE-BITE.p2s",
+  "folder": "work\\date_all\\state-12",
+  "texture": 503,
+  "sprite": "Azure-0594.png",
+  "spriteValidation": "unique-match-of-all-decodable-tiles",
+  "frame": "0x19758cc",
+  "origin": [
+    777.0,
+    723.0
+  ],
+  "boxes": [
+    {
+      "type": 1,
+      "sourcePointer": "0x19758ec",
+      "world": [
+        840.50732421875,
+        965.0,
+        1028.50732421875,
+        1001.0
+      ],
+      "sprite": [
+        63.50732421875,
+        242.0,
+        251.50732421875,
+        278.0
+      ]
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x19758f8",
+      "world": [
+        854.50732421875,
+        909.0,
+        1009.50732421875,
+        962.0
+      ],
+      "sprite": [
+        77.50732421875,
+        186.0,
+        232.50732421875,
+        239.0
+      ]
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1975904",
+      "world": [
+        896.50732421875,
+        798.0,
+        971.50732421875,
+        908.0
+      ],
+      "sprite": [
+        119.50732421875,
+        75.0,
+        194.50732421875,
+        185.0
+      ]
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1975910",
+      "world": [
+        969.50732421875,
+        841.0,
+        1008.50732421875,
+        877.0
+      ],
+      "sprite": [
+        192.50732421875,
+        118.0,
+        231.50732421875,
+        154.0
+      ]
+    }
+  ],
+  "scope": "Saved frame of main character only; independent projectile/effect objects excluded.",
+  "status": "verified",
+  "facing": "right"
+}

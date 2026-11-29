@@ -1,0 +1,74 @@
+{
+  "source": "伊達政宗\\必殺技\\MAGNUM STEP 一~二段目.p2s",
+  "character": "masamune",
+  "folder": "work\\nov21\\state-00",
+  "actor": 11017792,
+  "model": 10585536,
+  "buffer": 11234752,
+  "resource": 0,
+  "tex": 22732640,
+  "pal": 22730592,
+  "frame": 26692988,
+  "count": 3,
+  "sourceSprite": "Azure-0545.png",
+  "spriteValidation": "Unique alpha match of all decodable tiles",
+  "status": "verified",
+  "textureId": 461,
+  "boxes": [
+    {
+      "type": 0,
+      "sourcePointer": "0x1974d9c",
+      "world": [
+        993.053466796875,
+        817.0,
+        1234.053466796875,
+        904.0
+      ],
+      "sprite": [
+        154.053466796875,
+        7.0,
+        395.053466796875,
+        94.0
+      ]
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1974da8",
+      "world": [
+        830.053466796875,
+        910.0,
+        1045.053466796875,
+        1004.0
+      ],
+      "sprite": [
+        -8.946533203125,
+        100.0,
+        206.053466796875,
+        194.0
+      ]
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1974db4",
+      "world": [
+        917.053466796875,
+        792.0,
+        1162.053466796875,
+        929.0
+      ],
+      "sprite": [
+        78.053466796875,
+        -18.0,
+        323.053466796875,
+        119.0
+      ]
+    }
+  ],
+  "drawOrigin": [
+    839.0,
+    810.0
+  ],
+  "facing": "right",
+  "paletteColorOrder": "B5G5R5A1",
+  "memorySHA256": "000680cb80ddb0444ae462cc706dfcd7766f443dea5ea358f74e659b99f34be1"
+}

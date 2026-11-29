@@ -1,0 +1,56 @@
+{
+  "source": "真田幸村\\必殺技\\炎虎・二 10F.p2s",
+  "character": "yukimura",
+  "folder": "work\\nov21\\state-09",
+  "actor": 11017792,
+  "model": 10593984,
+  "buffer": 11234752,
+  "resource": 1,
+  "tex": 22732640,
+  "pal": 22730592,
+  "frame": 27055492,
+  "count": 2,
+  "status": "verified",
+  "textureId": 454,
+  "boxes": [
+    {
+      "type": 1,
+      "sourcePointer": "0x19cd5a4",
+      "world": [
+        797.84228515625,
+        950.0,
+        964.84228515625,
+        1001.0
+      ],
+      "sprite": [
+        81.84228515625,
+        226.0,
+        248.84228515625,
+        277.0
+      ]
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x19cd5b0",
+      "world": [
+        860.84228515625,
+        925.0,
+        996.84228515625,
+        984.0
+      ],
+      "sprite": [
+        144.84228515625,
+        201.0,
+        280.84228515625,
+        260.0
+      ]
+    }
+  ],
+  "drawOrigin": [
+    716.0,
+    724.0
+  ],
+  "facing": "right",
+  "paletteColorOrder": "B5G5R5A1",
+  "memorySHA256": "bd7f9b8c769b700313478345a2662f83cfeaaab458db402467ac5fd85d785a2d"
+}

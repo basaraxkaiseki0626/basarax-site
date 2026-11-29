@@ -1,0 +1,104 @@
+{
+  "source": "一撃\\HELL END DRAGON.p2s",
+  "folder": "work\\date_all\\state-06",
+  "texture": 582,
+  "sprite": "Azure-0875.png",
+  "spriteValidation": "complete-alpha",
+  "frame": "0x1977568",
+  "origin": [
+    628.0,
+    763.0
+  ],
+  "boxes": [
+    {
+      "type": 1,
+      "sourcePointer": "0x1977588",
+      "world": [
+        728.79052734375,
+        801.0,
+        784.79052734375,
+        962.0
+      ],
+      "sprite": [
+        100.79052734375,
+        38.0,
+        156.79052734375,
+        199.0
+      ],
+      "owner": "main"
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1977594",
+      "world": [
+        769.79052734375,
+        815.0,
+        833.79052734375,
+        844.0
+      ],
+      "sprite": [
+        141.79052734375,
+        52.0,
+        205.79052734375,
+        81.0
+      ],
+      "owner": "main"
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x19775a0",
+      "world": [
+        787.79052734375,
+        882.0,
+        845.79052734375,
+        982.0
+      ],
+      "sprite": [
+        159.79052734375,
+        119.0,
+        217.79052734375,
+        219.0
+      ],
+      "owner": "main"
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x19775ac",
+      "world": [
+        685.79052734375,
+        954.0,
+        875.79052734375,
+        1002.0
+      ],
+      "sprite": [
+        57.79052734375,
+        191.0,
+        247.79052734375,
+        239.0
+      ],
+      "owner": "main"
+    },
+    {
+      "type": 0,
+      "sourcePointer": "0x1a29764",
+      "world": [
+        709.79052734375,
+        750.0,
+        1017.79052734375,
+        932.0
+      ],
+      "owner": "0xa8fcac"
+    }
+  ],
+  "scope": "Main character and attacking owned effect objects on side 1; saved frame only.",
+  "status": "verified",
+  "facing": "right",
+  "effects": [
+    {
+      "actor": "0xa8fcac",
+      "resource": "0x4e27",
+      "status": "unresolved",
+      "error": "AssertionError(((984, 1, 4, 256, 128, 256, 128, 984), '0x1a0ed90'))"
+    }
+  ]
+}

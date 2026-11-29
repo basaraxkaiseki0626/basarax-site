@@ -1,0 +1,81 @@
+{
+  "source": "しゃがみ攻撃\\2A.p2s",
+  "folder": "work\\date_all\\state-00",
+  "texture": 349,
+  "sprite": "Azure-0346.png",
+  "spriteValidation": "complete-alpha",
+  "frame": "0x1970cdc",
+  "origin": [
+    891.0,
+    835.0
+  ],
+  "boxes": [
+    {
+      "type": 0,
+      "sourcePointer": "0x1970cfc",
+      "world": [
+        1085.601318359375,
+        916.0,
+        1138.601318359375,
+        963.0
+      ],
+      "sprite": [
+        194.601318359375,
+        81.0,
+        247.601318359375,
+        128.0
+      ]
+    },
+    {
+      "type": 0,
+      "sourcePointer": "0x1970d08",
+      "world": [
+        1027.601318359375,
+        881.0,
+        1096.601318359375,
+        936.0
+      ],
+      "sprite": [
+        136.601318359375,
+        46.0,
+        205.601318359375,
+        101.0
+      ]
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1970d14",
+      "world": [
+        943.6013793945312,
+        832.0,
+        1061.601318359375,
+        911.0
+      ],
+      "sprite": [
+        52.60137939453125,
+        -3.0,
+        170.601318359375,
+        76.0
+      ]
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1970d20",
+      "world": [
+        908.6013793945312,
+        890.0,
+        1040.601318359375,
+        1001.0
+      ],
+      "sprite": [
+        17.60137939453125,
+        55.0,
+        149.601318359375,
+        166.0
+      ]
+    }
+  ],
+  "scope": "Saved frame of main character only; independent projectile/effect objects excluded.",
+  "status": "verified",
+  "facing": "right"
+}

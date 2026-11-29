@@ -1,0 +1,1 @@
+window.BASARAX_REPLAYS = [];

@@ -1,0 +1,81 @@
+{
+  "source": "必殺技\\DEATH FANG 一段目.p2s",
+  "folder": "work\\date_all\\state-07",
+  "texture": 435,
+  "sprite": "Azure-0515.png",
+  "spriteValidation": "complete-alpha",
+  "frame": "0x1974404",
+  "origin": [
+    795.0,
+    772.0
+  ],
+  "boxes": [
+    {
+      "type": 0,
+      "sourcePointer": "0x1974424",
+      "world": [
+        930.2655029296875,
+        875.0,
+        1066.2655029296875,
+        985.0
+      ],
+      "sprite": [
+        135.2655029296875,
+        103.0,
+        271.2655029296875,
+        213.0
+      ]
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1974430",
+      "world": [
+        801.2655029296875,
+        903.0,
+        851.2655029296875,
+        1012.0
+      ],
+      "sprite": [
+        6.2655029296875,
+        131.0,
+        56.2655029296875,
+        240.0
+      ]
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x197443c",
+      "world": [
+        850.2655029296875,
+        820.0,
+        973.2655029296875,
+        1008.0
+      ],
+      "sprite": [
+        55.2655029296875,
+        48.0,
+        178.2655029296875,
+        236.0
+      ]
+    },
+    {
+      "type": 1,
+      "sourcePointer": "0x1974448",
+      "world": [
+        911.2655029296875,
+        889.0,
+        1013.2655029296875,
+        989.0
+      ],
+      "sprite": [
+        116.2655029296875,
+        117.0,
+        218.2655029296875,
+        217.0
+      ]
+    }
+  ],
+  "scope": "Saved frame of main character only; independent projectile/effect objects excluded.",
+  "status": "verified",
+  "facing": "right"
+}
