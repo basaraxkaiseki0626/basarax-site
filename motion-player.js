@@ -58,6 +58,8 @@
    panel.setAttribute('aria-label',config.input+' 動作プレーヤー');
    const content=node('div','motion-content');panel.append(content);
    const status=node('p','motion-status','動きを読み込みます。');content.append(status);
+   let viewMode="all";
+   const viewBox=()=>viewMode==="body"&&data.bodyViewBox?data.bodyViewBox:data.viewBox;
    let pending=false,ready=false,data,frame=1,playing=false,raf=0,lastTime=0,carry=0,loopWait=0;
    let canvas,ctx,readout,seek,play,loop,speed,hitboxes=true,buttons=[],observer=null,maskCanvas,maskContext;
    const images=new Map();
@@ -70,7 +72,8 @@
    function draw(){
     const pose=data.frames.find(p=>frame>=p.first&&frame<=p.last);
     if(!pose)return;
-    const [left,top,width,height]=data.viewBox;
+    const [left,top,width,height]=viewBox();
+    if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;ctx.imageSmoothingEnabled=false;}
     ctx.clearRect(0,0,width,height);
     if(data.background){ctx.fillStyle=data.background;ctx.fillRect(0,0,width,height);}
     const states=new Set(pose.states||[]);
@@ -82,7 +85,11 @@
     for(const layer of pose.layers){
      const img=images.get(layer.src),x=layer.x-left,y=layer.y-top;
      ctx.save();ctx.globalCompositeOperation=layer.blend==='lighter'?'lighter':'source-over';
-     ctx.drawImage(img,x,y,layer.width,layer.height);ctx.restore();
+     if(layer.rotation){
+      const px=layer.pivotX-left,py=layer.pivotY-top;
+      ctx.translate(px,py);ctx.rotate(layer.rotation);ctx.drawImage(img,x-px,y-py,layer.width,layer.height);
+     }else ctx.drawImage(img,x,y,layer.width,layer.height);
+     ctx.restore();
      if((!layer.owner||layer.owner==='body')&&tint){
       const color=tint[2];
       maskCanvas.width=Math.ceil(layer.width);maskCanvas.height=Math.ceil(layer.height);
@@ -140,7 +147,8 @@
       button.onclick=()=>{hitboxes=boxes;for(const [b,v] of buttons)b.setAttribute('aria-pressed',String(v===boxes));draw();};
       buttons.push([button,boxes]);tabs.append(button);
      }
-     canvas=node('canvas','motion-canvas');canvas.width=data.viewBox[2];canvas.height=data.viewBox[3];canvas.setAttribute('role','img');
+     if(data.bodyViewBox){viewMode=data.defaultView==='body'?'body':'all';const framing=node('label',null,'表示範囲 '),select=node('select');select.setAttribute('aria-label',config.input+' 表示範囲');for(const [value,text]of [['body','キャラ寄り'],['all','全体']]){const option=node('option',null,text);option.value=value;option.selected=value===viewMode;select.append(option);}select.onchange=()=>{viewMode=select.value;draw();};framing.append(select);tabs.append(framing);}
+     canvas=node('canvas','motion-canvas');canvas.width=viewBox()[2];canvas.height=viewBox()[3];canvas.setAttribute('role','img');
      ctx=canvas.getContext('2d');ctx.imageSmoothingEnabled=false;
      maskCanvas=document.createElement('canvas');maskContext=maskCanvas.getContext('2d');
      const stage=node('div','motion-stage');stage.append(canvas);
