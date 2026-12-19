@@ -1,0 +1,8 @@
+header.site-header{flex-wrap:wrap}
+.site-header a.language{margin-left:auto;white-space:nowrap;font-size:14px;font-weight:bold;border:1px solid currentColor;padding:5px 10px;border-radius:5px;text-decoration:none;color:inherit}
+.site-header a.language:hover{text-decoration:underline}
+html[lang=en] .site-nav,html[lang=en] .image-tabs,html[lang=en] .motion-controls{flex-wrap:wrap}
+html[lang=en] .stats div,html[lang=en] .move-card,html[lang=en] .move-heading>*{min-width:0;overflow-wrap:anywhere}
+html[lang=en] select{max-width:100%}
+html[lang=en] .game-selector .selection-preview small{display:block;text-align:center}
+@media(max-width:980px){header.site-header .site-nav{order:3;width:100%;flex-wrap:wrap;justify-content:flex-start;gap:4px}header.site-header .private{display:none}}
